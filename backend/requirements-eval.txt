@@ -1,0 +1,4 @@
+# Extra deps for the LLM-as-judge generation eval (rag_utils/eval/).
+# Kept out of requirements.txt so the serving install stays lean.
+-r requirements.txt
+deepeval==4.0.9
